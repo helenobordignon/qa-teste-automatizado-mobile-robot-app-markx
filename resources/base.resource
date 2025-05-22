@@ -3,6 +3,8 @@ Documentation    Tudo deve começar nesse arquivo
 
 Library    AppiumLibrary
 
+Resource    screens/login.resource
+
 *** Keywords ***
 
 Abrir App
@@ -21,6 +23,6 @@ Abrir App
 
 Fechar App
     [Documentation]    Fecha o app 
-    
+
     Capture Page Screenshot
     Close Application
