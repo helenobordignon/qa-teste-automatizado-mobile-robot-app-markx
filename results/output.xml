@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.11.9 on win32)" generated="2025-05-20T21:58:50.107074" rpa="false" schemaversion="5">
+<suite id="s1" name="Markx-Robot" source="C:\QAx\projects\markx-robot">
+<suite id="s1-s1" name="Tests" source="C:\QAx\projects\markx-robot\tests">
+<suite id="s1-s1-s1" name="Login" source="C:\QAx\projects\markx-robot\tests\login.robot">
+<test id="s1-s1-s1-t1" name="Deve logar com sucesso" line="7">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>http://localhost:4723</arg>
+<arg>automationName=UiAutomator2</arg>
+<arg>platformName=Android</arg>
+<arg>deviceName=emulator-5554</arg>
+<arg>udid=emulator-5554</arg>
+<arg>autoGrantPermissions=true</arg>
+<arg>app=${EXECDIR}/apps/markx.apk</arg>
+<doc>Opens a new application to given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.1/cli/args/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | no     | alias             |
+| strict_ssl          | No     | allows you to send commands to an invalid certificate host like a self-signed one. |</doc>
+<status status="PASS" start="2025-05-20T21:58:51.519784" elapsed="85.663620"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-05-20T22:00:27.188587" level="INFO">Slept 10 seconds.</msg>
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-05-20T22:00:17.185969" elapsed="10.002618"/>
+</kw>
+<status status="PASS" start="2025-05-20T21:58:51.514908" elapsed="95.674892"/>
+</test>
+<doc>Testes de Login</doc>
+<status status="PASS" start="2025-05-20T21:58:50.386865" elapsed="96.808495"/>
+</suite>
+<status status="PASS" start="2025-05-20T21:58:50.376754" elapsed="96.824220"/>
+</suite>
+<status status="PASS" start="2025-05-20T21:58:50.294138" elapsed="96.910800"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Markx-Robot" id="s1" pass="1" fail="0" skip="0">Markx-Robot</stat>
+<stat name="Tests" id="s1-s1" pass="1" fail="0" skip="0">Markx-Robot.Tests</stat>
+<stat name="Login" id="s1-s1-s1" pass="1" fail="0" skip="0">Markx-Robot.Tests.Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

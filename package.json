@@ -1,0 +1,25 @@
+{
+  "name": "markx-robot",
+  "version": "1.0.0",
+  "description": "Projeto de Automação de interface Mobile com Robot-framework e Appium",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "qa-teste-automatizado-mobile-robot-app-markx"
+  },
+  "author": "Heleno Bordignon",
+  "license": "ISC",
+  "dependencies": {
+    "appium": "^2.18.0",
+    "markx-robot": "file:"
+  },
+  "devDependencies": {
+    "appium-uiautomator2-driver": "^4.2.3"
+  }
+}
