@@ -12,8 +12,10 @@ Test Teardown    Fechar App
 Deve cadastrar uma nova tarefa
     [Documentation]    Cadastra uma nova tarefa
     
-    Fazer Login
-    ${tarefa_1}    Set Variable    Estudar xpath    
+    ${tarefa_1}    Set Variable    Estudar xpath
+    Remover tarefa dao Banco de Dados    ${tarefa_1}
+
+    Fazer Login  
     Criar uma nova tarefa        ${tarefa_1}
     Validar tarefa criada        ${tarefa_1}   
     
