@@ -6,7 +6,7 @@ client = MongoClient("mongodb+srv://helenobordignon:1234567890@cluster0.g8ukntd.
 db = client['RobotFramework']
 
 
-@keyword('Remover tarefa dao Banco de Dados')
+@keyword('Remover tarefa do Banco de Dados')
 def remove_tarefa_por_nome(nome_tarefa):
     """
     Remove a tarefa com o nome especificado do banco de dados.

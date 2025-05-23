@@ -3,6 +3,8 @@ Documentation    Elementos e ações da tela de cadastro de tarefas
 
 Library    AppiumLibrary
 
+Resource    ${EXECDIR}/resources/base.resource
+
 *** Variables ***
 ${element_tarefa}    xpath=//*[contains(@text,"nova tarefa")]
 ${element_botao}     xpath=//*[@resource-id="createTask"]
@@ -22,11 +24,21 @@ Criar uma nova tarefa
     # clica no botão de criar tarefa
     Click Element    ${element_botao}
 
-Validar tarefa criada
-    [Documentation]    Valida se a tarefa foi criada com sucesso
-    [Arguments]    ${nome_tarefa}
-    
     # Valida se a tarefa foi criada
     Wait Until Element Is Visible     
     ...    xpath=//*[@resource-id="taskText"][@text="${nome_tarefa}"]
-    ...    5
+    ...    5    
+
+Remover uma tarefa
+    [Documentation]    Remove uma tarefa
+    [Arguments]    ${nome_tarefa}
+    
+    # Espera o elemento de tarefa estar visível para validar a tela
+    Wait Until Element Is Visible     ${element_tarefa}    5
+
+    # Clica no botão de remover tarefa
+    Click Element    xpath=//*[@text="${nome_tarefa}"]/../..//*[@resource-id="removeTask"]
+    Clicar pop-up    SIM
+    # Valida se a tarefa foi removida
+    Wait Until Page Does Not Contain    ${nome_tarefa}    5
+

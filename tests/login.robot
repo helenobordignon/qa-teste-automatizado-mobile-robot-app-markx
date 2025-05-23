@@ -1,7 +1,7 @@
 *** Settings ***
 Documentation    Testes de Login
 
-Resource    ../resources/base.resource
+Resource    ${EXECDIR}/resources/base.resource
 
 Test Setup        Abrir App
 Test Teardown     Fechar App

@@ -5,7 +5,6 @@ Library    AppiumLibrary
 Library    libs/mongo.py
 
 Resource    screens/login.resource
-Resource    screens/tarefas.resource
 
 *** Keywords ***
 
@@ -28,3 +27,11 @@ Fechar App
 
     Capture Page Screenshot
     Close Application
+
+Clicar pop-up
+    [Documentation]    Clica no popup de permissão
+    [Arguments]    ${texto}
+    
+    ${elemento_xpath_pop_up}    Set Variable    xpath=//android.widget.Button[@text="${texto}"]
+    Wait Until Element Is Visible    ${elemento_xpath_pop_up}        5
+    Click Element                    ${elemento_xpath_pop_up}
