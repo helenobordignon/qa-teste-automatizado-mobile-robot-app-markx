@@ -5,7 +5,7 @@ Library    AppiumLibrary
 
 *** Variables ***
 ${element_tarefa}    xpath=//*[contains(@text,"nova tarefa")]
-${element_botao}     xpath=//*[resource-id="create_task"]
+${element_botao}     xpath=//*[@resource-id="createTask"]
 
 *** Keywords ***
 
@@ -21,3 +21,12 @@ Criar uma nova tarefa
 
     # clica no botão de criar tarefa
     Click Element    ${element_botao}
+
+Validar tarefa criada
+    [Documentation]    Valida se a tarefa foi criada com sucesso
+    [Arguments]    ${nome_tarefa}
+    
+    # Valida se a tarefa foi criada
+    Wait Until Element Is Visible     
+    ...    xpath=//*[@resource-id="taskText"][@text="${nome_tarefa}"]
+    ...    5

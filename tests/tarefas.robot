@@ -13,6 +13,8 @@ Deve cadastrar uma nova tarefa
     [Documentation]    Cadastra uma nova tarefa
     
     Fazer Login
-    Criar uma nova tarefa    Estudar xpath
+    ${tarefa_1}    Set Variable    Estudar xpath    
+    Criar uma nova tarefa        ${tarefa_1}
+    Validar tarefa criada        ${tarefa_1}   
     
 
