@@ -11,7 +11,7 @@ def remove_tarefa_por_nome(nome_tarefa):
     """
     Remove a tarefa com o nome especificado do banco de dados.
     """
-    collection = db['task']
+    collection = db['tasks']
     collection.delete_many({'text': nome_tarefa})
     print(f"Tarefa '{nome_tarefa}' removida com sucesso.")
 

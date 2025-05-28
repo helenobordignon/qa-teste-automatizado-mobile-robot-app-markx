@@ -42,3 +42,12 @@ Remover uma tarefa
     # Valida se a tarefa foi removida
     Wait Until Page Does Not Contain    ${nome_tarefa}    5
 
+Marcar Tarefa como Concluída
+    [Documentation]    Marca uma tarefa como concluída
+    [Arguments]    ${nome_tarefa}
+    
+    # Marca a tarefa como concluída
+    Click Element    xpath=//*[@text="${nome_tarefa}"]/..
+    # Valida o elemento da tarefa marcada na tela
+    Wait Until Element Is Visible     xpath=//*[@text="${nome_tarefa}"]/..//android.widget.ImageView   5
+
