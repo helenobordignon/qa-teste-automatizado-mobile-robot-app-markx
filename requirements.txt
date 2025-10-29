@@ -1,0 +1,34 @@
+# Dependências Python necessárias para este projeto
+# Recomendado: Python 3.11+ (o projeto contém bytecode para 3.11)
+
+# Robot Framework core
+robotframework>=6.0.0
+
+# Appium support for Robot Framework (imported in recursos as 'AppiumLibrary')
+robotframework-appiumlibrary>=1.6.0
+
+# Cliente Python para o Appium server
+appium-python-client>=3.0.0
+
+# MongoDB client usado em resources/libs/mongo.py
+pymongo>=4.0.0
+
+# Observações:
+# - O Appium server (node) é instalado via npm (veja package.json no repositório);
+#   instale-o globalmente ou use npx: npm install -g appium  (ou: npx appium)
+# - Se preferir pins exatos, ajuste as versões acima conforme seu ambiente.
+
+# Instalação (Windows - cmd.exe):
+# 1) Crie/ative seu virtualenv (opcional, recomendado):
+#    python -m venv .venv
+#    .venv\Scripts\activate
+# 2) Instale as dependências Python:
+#    python -m pip install --upgrade pip
+#    python -m pip install -r requeriments.txt
+
+# Iniciar Appium server (se estiver usando npx):
+#    npx appium
+
+# Executar os testes Robot (exemplo):
+#    robot --outputdir results tests
+
